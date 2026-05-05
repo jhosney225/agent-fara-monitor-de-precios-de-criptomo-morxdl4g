@@ -1,0 +1,6 @@
+{
+  "name": "agent-fara-monitor-de-precios-de-criptomo-morxdl4g",
+  "version": "1.0.0",
+  "description": "Proyecto de Fara [Gen27]: monitor de precios de criptomonedas con alertas",
+  "main": "index.js"
+}
